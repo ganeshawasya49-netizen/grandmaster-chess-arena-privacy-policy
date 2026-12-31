@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Grandmaster Online - Real-Time Chess for Mobile & Web</title>
+    <meta name="description" content="Play real-time online multiplayer chess, private friend rooms, AI engine matches, and local two-player with standard chess rules, time controls, and touch optimization." />
+    <meta property="og:title" content="Grandmaster Online - Real-Time Chess for Mobile & Web" />
+    <meta property="og:description" content="Play real-time online multiplayer chess, private friend rooms, AI engine matches, and local two-player with standard chess rules, time controls, and touch optimization." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F7F5EE" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" href="/assets/app-logo.png" />
+    <link rel="apple-touch-icon" href="/assets/app-logo.png" />
+    <link rel="preload" as="image" href="/assets/app-logo-square.png" />
+    <link rel="privacy-policy" href="/privacy-policy.html" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('chess_ui_theme_v2');
+          var isDark = saved === 'dark';
+          document.documentElement.classList.toggle('dark', isDark);
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', isDark ? '#0B0D18' : '#F7F5EE');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F5EE] dark:bg-[#0B0D18] text-[#131626] dark:text-[#F8FAFC] antialiased transition-colors duration-200">
+    <div id="root"></div>
+    <noscript>
+      <main id="privacy-policy" style="max-width:760px;margin:0 auto;padding:32px 20px;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;line-height:1.65;color:#131626;background:#F7F5EE;">
+        <h1 style="font-size:28px;margin:0 0 8px;">Privacy Policy — Grandmaster Chess</h1>
+        <p style="color:#666B82;font-size:14px;margin:0 0 24px;">Package ID: <code>com.grandmasterchess.arena</code> · Effective Date: January 1, 2026 · Last Updated: December 30, 2026</p>
+
+        <section>
+          <h2>1. Introduction</h2>
+          <p>Welcome to Grandmaster Chess (&quot;we&quot;, &quot;our&quot;, or &quot;us&quot;). We are committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and share information when you use the Grandmaster Chess Android application (<code>com.grandmasterchess.arena</code>) and web platform.</p>
+        </section>
+
+        <section>
+          <h2>2. Information We Collect</h2>
+          <ul>
+            <li><strong>Account &amp; Profile Data:</strong> When you sign in with Google or create an email/password account, we collect your display name, email address, selected avatar, Elo rating, and match history. Guest players can play locally without creating an account.</li>
+            <li><strong>Gameplay &amp; Progress Data:</strong> Chess moves, puzzle completions, daily rewards, preferences, and unlocked themes stored locally on your device and synced via Firebase Cloud Firestore when signed in.</li>
+            <li><strong>Advertising &amp; Device Identifiers:</strong> Through the Google Mobile Ads SDK (AdMob), device information, IP address, Android Advertising ID, and ad interaction metrics may be collected to serve and measure advertisements.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>3. How We Use Information</h2>
+          <ul>
+            <li>Provide real-time online multiplayer matches, private friend rooms, AI engine games, and local two-player gameplay.</li>
+            <li>Save and synchronize player ratings, match history, leaderboards, and cosmetic theme unlocks.</li>
+            <li>Display banner and interstitial ads via Google AdMob and respect user consent choices via Google&apos;s User Messaging Platform (UMP).</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>4. Third-Party Services</h2>
+          <ul>
+            <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Ad delivery, fraud prevention, and regional consent management (GDPR/CCPA). See <a href="https://policies.google.com/privacy" style="color:#C83F14;">Google&apos;s Privacy Policy</a>.</li>
+            <li><strong>Firebase (Google Cloud):</strong> Authentication and Cloud Firestore persistence. See <a href="https://firebase.google.com/support/privacy" style="color:#C83F14;">Firebase Privacy Information</a>.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>5. Data Storage, Security &amp; Retention</h2>
+          <p>Data is stored locally on your device and encrypted in transit when synced with Firebase. Cloud account data is retained while your account remains active and deleted promptly upon verified deletion request.</p>
+        </section>
+
+        <section>
+          <h2>6. Your Rights, Ad Choices &amp; Data Deletion</h2>
+          <p>You can toggle personalized ads and open privacy consent settings inside the app under <strong>Profile → Privacy Preferences</strong>. To request account or data deletion, email <a href="mailto:support@grandmasterchess.app" style="color:#C83F14;">support@grandmasterchess.app</a>.</p>
+        </section>
+
+        <section>
+          <h2>7. Children&apos;s Privacy</h2>
+          <p>Grandmaster Chess is designed for a general audience and does not knowingly collect personal information from children under 13 in violation of COPPA.</p>
+        </section>
+
+        <section>
+          <h2>8. Contact Us</h2>
+          <p>Questions or requests regarding this Privacy Policy: <a href="mailto:support@grandmasterchess.app" style="color:#C83F14;">support@grandmasterchess.app</a>. Standalone copy: <a href="/privacy-policy.html" style="color:#C83F14;">/privacy-policy.html</a>.</p>
+        </section>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
